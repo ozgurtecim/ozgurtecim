@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Özgür
 
-<!--
-**ozgurtecim/ozgurtecim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Engineering student at **Istanbul University**. I enjoy understanding how software works from the ground up, from data structures and algorithms to how a program actually runs on the processor.
 
-Here are some ideas to get you started:
+- Currently building a banking database in PostgreSQL and working with a six-person team on a post-earthquake road access analysis for Istanbul
+- Looking for a **software engineering internship for Summer 2027**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| Hospital Appointment and Triage System | Scheduling with per-doctor time slots, waiting lists and a priority queue for urgent patients; later refactored with C++20 coroutines | C++ |
+| Battle Zoo Arena | Turn-based team battle game built on abstract classes, interfaces and polymorphism | C++ |
+| University Course Registration Database | E-R model, constrained relational schema and analytical SQL queries | PostgreSQL, Docker |
+
+### Tech
+
+C++ · C · SQL · Python · Git · PostgreSQL · Docker
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/ozgurtecim/)
