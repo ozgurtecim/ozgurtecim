@@ -1,4 +1,4 @@
-## Hi, I'm Özgür
+## Hi, I'm Özgür Tecim
 
 Third-year Computer Engineering student at **Istanbul University**. I enjoy understanding how software works from the ground up, from data structures and algorithms to how a program actually runs on the processor.
 
